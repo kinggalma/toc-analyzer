@@ -1,0 +1,18 @@
+# Local runtime files
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.log
+
+# 인증 설정 (로컬 전용 — Streamlit Cloud secrets로 대체)
+config.yaml
+.github_token
+.streamlit/secrets.toml
+
+# Source PDFs are only needed when regenerating data/toc_data.xlsx.
+*.pdf
+
+# Keep the generated search data in git for web deployment.
+data/*.xlsx
+!data/toc_data.xlsx
